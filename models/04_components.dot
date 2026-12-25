@@ -1,0 +1,7 @@
+digraph G {graph [bgcolor="white",fontname="DejaVu Sans",fontsize=12,margin=0.1,nodesep=0.28,ranksep=0.5]; node [fontname="DejaVu Sans",fontsize=12,shape=box,style=filled,fillcolor="#f4f4f4",color="#333333"]; edge [fontname="DejaVu Sans",fontsize=10,color="#333333"];rankdir=TB; node[shape=component]; web[label="«component»
+АРМ (браузер)"]; auth[label="«component»
+Доступ и роли"]; reg[label="«component»
+Реестр договоров"]; ctrl[label="«component»
+Контроль обязательств"]; rep[label="«component»
+Отчётность"]; job[label="«component»
+Планировщик уведомлений"]; db[shape=cylinder,label="PostgreSQL"]; mail[label="Почтовый сервер"]; web->auth[style=dashed,label="HTTPS"]; web->reg[style=dashed];web->ctrl[style=dashed];web->rep[style=dashed]; reg->db;auth->db;ctrl->db;rep->db;job->db;job->mail[label="SMTP/TLS"];}

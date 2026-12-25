@@ -1,0 +1,8 @@
+digraph G {graph [bgcolor="white",fontname="DejaVu Sans",fontsize=12,margin=0.1,nodesep=0.28,ranksep=0.5]; node [fontname="DejaVu Sans",fontsize=12,shape=box,style=filled,fillcolor="#f4f4f4",color="#333333"]; edge [fontname="DejaVu Sans",fontsize=10,color="#333333"];rankdir=TB; node[shape=box3d]; pc[label="«device»
+ПК пользователя
+Браузер"]; subgraph cluster_srv{label="«node» Сервер приложений / Linux";ng[label="«executionEnvironment»
+Nginx"]; app[label="«executionEnvironment»
+Gunicorn + Django"]; worker[label="«artifact»
+Планировщик"];files[label="«artifact»
+Файловый том"];ng->app[label="HTTP (локально)"];app->files;}; subgraph cluster_db{label="«node» Сервер данных / Linux";db[shape=cylinder,label="PostgreSQL"];}; backup[label="«node» Резервное
+хранилище"];db->backup[label="ежедневно"]; smtp[label="Почтовый сервер"];pc->ng[label="HTTPS :443"];app->db[label="TCP :5432 (закрытая сеть)"];worker->db;worker->smtp[label="SMTP/TLS"];files->backup[style=dashed];}

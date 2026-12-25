@@ -1,0 +1,7 @@
+digraph G {graph [bgcolor="white",fontname="DejaVu Sans",fontsize=12,margin=0.1,nodesep=0.28,ranksep=0.5]; node [fontname="DejaVu Sans",fontsize=12,shape=box,style=filled,fillcolor="#f4f4f4",color="#333333"]; edge [fontname="DejaVu Sans",fontsize=10,color="#333333"];rankdir=LR; node [shape=plaintext,style=""]; i[label="Подписанный договор,
+условия, акты"]; o[label="Реестр, статусы,
+отчёт, уведомления"]; c[label="Регламент, сроки,
+права доступа"]; m[label="Куратор, исполнитель,
+руководитель, ИС"]; a[shape=box,style=filled,fillcolor="#f4f4f4",label="A0
+Контролировать исполнение
+договора",width=3,height=1.1]; i->a [label="Вход"]; a->o [label="Выход"]; {rank=same;c;a;m}; c->a [constraint=false,label="Управление"]; m->a [constraint=false,label="Механизмы"]; c->a->m[style=invis];}

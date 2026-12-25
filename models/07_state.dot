@@ -1,0 +1,5 @@
+digraph G {graph [bgcolor="white",fontname="DejaVu Sans",fontsize=12,margin=0.1,nodesep=0.28,ranksep=0.5]; node [fontname="DejaVu Sans",fontsize=12,shape=box,style=filled,fillcolor="#f4f4f4",color="#333333"]; edge [fontname="DejaVu Sans",fontsize=10,color="#333333"];rankdir=TB; node[shape=box,style="rounded,filled"]; start[shape=circle,label="",width=0.18,fillcolor="#222222"]; draft[label="Черновик"]; active[label="Действует"]; done[label="Исполнен"]; term[label="Расторгнут"]; final[shape=doublecircle,label="",width=0.18,fillcolor="#222222"]; start->draft[label="создание"]; draft->active[label="активировать
+[карточка заполнена, есть обязательства]"]; active->done[label="закрыть
+[все обязательства приняты]"]; active->term[label="расторгнуть
+[основание указано]"]; done->final;term->final; active->active[label="изменить срок
+[основание и права]"];}

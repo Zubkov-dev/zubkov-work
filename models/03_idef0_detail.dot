@@ -1,0 +1,5 @@
+digraph G {graph [bgcolor="white",fontname="DejaVu Sans",fontsize=12,margin=0.1,nodesep=0.28,ranksep=0.5]; node [fontname="DejaVu Sans",fontsize=12,shape=box,style=filled,fillcolor="#f4f4f4",color="#333333"]; edge [fontname="DejaVu Sans",fontsize=10,color="#333333"];rankdir=TB; i[shape=plaintext,label="Подписанный договор"]; a[label="A1. Зарегистрировать
+договор"]; b[label="A2. Назначить
+обязательства"]; c[label="A3. Контролировать
+сроки и документировать"]; d[label="A4. Проверить и
+закрыть договор"]; o[shape=plaintext,label="Отчёт, закрытый договор"]; i->a->b->c->d->o; c->b[label="Уточнение плана",constraint=false]; ctrl[shape=plaintext,label="Регламент, договорные условия"]; mech[shape=plaintext,label="Куратор, исполнитель, ИС"]; ctrl->a [style=dashed];ctrl->c [style=dashed]; mech->b[style=dashed];mech->d[style=dashed];}
